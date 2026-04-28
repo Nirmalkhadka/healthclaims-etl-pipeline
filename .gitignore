@@ -1,0 +1,6 @@
+__pycache__/
+.env
+*.pyc
+db/claims.db
+data/processed/
+data/logs/
