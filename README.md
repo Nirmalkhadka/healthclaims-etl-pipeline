@@ -69,5 +69,4 @@ Reports   Dashboard
 
 ## Sample Output
 
-_Dashboard screenshot placeholder (add image here)._  
-Example path: `docs/images/dashboard-sample.png`
+![Alt Text](https://github.com/Nirmalkhadka/healthclaims-etl-pipeline/blob/6c50fbdb471331ceb0af117f2b172a0ea836d5ae/Screenshot%20(453).png)`
